@@ -1,12 +1,12 @@
 tap "akhayam99/tap"
 tap "cloudflare/cloudflare"
-tap "gcenx/wine"
 tap "homebrew/bundle"
 tap "homebrew/services"
 tap "khanhas/tap"
 tap "messense/macos-cross-toolchains"
 tap "meta/fb", "https://github.com/meta/homebrew-fb.git"
 tap "minacle/chntpw"
+tap "mobile-dev-inc/tap"
 tap "ngrok/ngrok"
 tap "oven-sh/bun"
 tap "sidneys/homebrew"
@@ -102,6 +102,8 @@ brew "libass"
 brew "tesseract"
 # Play, record, convert, and stream audio and video
 brew "ffmpeg@4"
+# Fast and simple Node.js version manager
+brew "fnm"
 # Next-gen compiler infrastructure
 brew "llvm"
 # Open-source alternative to the OpenGL Utility Toolkit (GLUT) library
@@ -114,8 +116,6 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
-# Extensions to follow Vincent Driessen's branching model
-brew "git-flow"
 # Official GitLab CI runner
 brew "gitlab-runner", restart_service: :changed
 # OpenGL Extension Wrangler Library
@@ -168,8 +168,6 @@ brew "nghttp2"
 brew "nginx"
 # Port scanning utility for large networks
 brew "nmap"
-# Manage multiple Node.js versions
-brew "nvm"
 # Development kit for the Java programming language
 brew "openjdk@17"
 # OpenBSD freely-licensed SSH connectivity tools
@@ -182,10 +180,6 @@ brew "pipx"
 brew "poppler"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.8"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.9"
 # Software environment for statistical computing
 brew "r", link: false
 # Ruby version manager
@@ -208,8 +202,6 @@ brew "scrcpy"
 brew "sevenzip"
 # Database of common MIME types
 brew "shared-mime-info"
-# Command-line interface for https://speedtest.net bandwidth tests
-brew "speedtest-cli"
 # Tool to enforce Swift style and conventions
 brew "swiftlint"
 # User interface to the TELNET protocol
@@ -230,12 +222,8 @@ brew "yarn"
 brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
-brew "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu"
-brew "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu"
-brew "minacle/chntpw/chntpw"
-brew "oven-sh/bun/bun"
-brew "sidneys/homebrew/youtube-dl"
-brew "stripe/stripe-cli/stripe"
+# The easiest way to automate UI testing for your mobile app
+brew "mobile-dev-inc/tap/maestro", trusted: true
 # iOS App Store alternative
 cask "altserver"
 # Transfer files from and to an Android smartphone
@@ -248,12 +236,8 @@ cask "android-studio"
 cask "anydesk"
 # Application uninstaller
 cask "appcleaner"
-# Chromium based browser
-cask "arc"
 # Translation editor
 cask "babeledit"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # Cross platform SQL editor and database management app
 cask "beekeeper-studio"
 # E-books management software
@@ -266,12 +250,15 @@ cask "codexbar"
 cask "cyberduck"
 # Voice and text chat software
 cask "discord"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Collaborative team software
 cask "figma"
 # Network scanner
 cask "fing"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -283,20 +270,17 @@ cask "gitkraken"
 cask "google-chrome"
 # Graphically shows disk usage within a file system
 cask "grandperspective"
-# Open Source Multimedia Framework
-cask "gstreamer-runtime"
 # Speech to text application
 cask "handy"
-# Utility to hide menu bar items
-cask "hiddenbar"
-# IDE for Java development - community edition
-cask "intellij-idea-ce"
+# Java IDE by JetBrains
+cask "intellij-idea"
 # WordPress local development tool by Flywheel
 cask "local"
 # Software for Logitech devices
 cask "logi-options+"
 # File system integration
 cask "macfuse"
+# Graphical MQTT client for browsing topics and inspecting messages
 cask "mqtt-explorer"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
@@ -322,6 +306,8 @@ cask "spotify"
 cask "stats"
 # Video game digital distribution service
 cask "steam"
+# Menu bar customization tool
+cask "swiftbar"
 # Native GUI tool for relational databases
 cask "tableplus"
 # Mesh VPN based on WireGuard
@@ -346,8 +332,6 @@ cask "whatsapp"
 cask "wireshark-app"
 # Install and switch between multiple versions of Xcode
 cask "xcodes-app"
-# Open-source version of the X.Org X Window System
-cask "xquartz"
 # OpenJDK distribution from Azul
 cask "zulu@17"
 vscode "anthropic.claude-code"
