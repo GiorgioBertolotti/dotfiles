@@ -222,8 +222,14 @@ brew "yarn"
 brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
+brew "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu"
+brew "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu"
+brew "minacle/chntpw/chntpw"
 # The easiest way to automate UI testing for your mobile app
 brew "mobile-dev-inc/tap/maestro", trusted: true
+brew "oven-sh/bun/bun"
+brew "sidneys/homebrew/youtube-dl"
+brew "stripe/stripe-cli/stripe"
 # iOS App Store alternative
 cask "altserver"
 # Transfer files from and to an Android smartphone
