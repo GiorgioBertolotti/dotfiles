@@ -222,14 +222,20 @@ brew "yarn"
 brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
-brew "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu"
-brew "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu"
-brew "minacle/chntpw/chntpw"
+# aarch64-unknown-linux-gnu Toolchain
+brew "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu", trusted: true
+# x86_64-unknown-linux-gnu Toolchain
+brew "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu", trusted: true
+# The Offline NT Password Editor
+brew "minacle/chntpw/chntpw", trusted: true
 # The easiest way to automate UI testing for your mobile app
 brew "mobile-dev-inc/tap/maestro", trusted: true
-brew "oven-sh/bun/bun"
-brew "sidneys/homebrew/youtube-dl"
-brew "stripe/stripe-cli/stripe"
+# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
+brew "oven-sh/bun/bun", trusted: true
+# Download YouTube videos from the command-line
+brew "sidneys/homebrew/youtube-dl", trusted: true
+# Stripe CLI utility
+brew "stripe/stripe-cli/stripe", trusted: true
 # iOS App Store alternative
 cask "altserver"
 # Transfer files from and to an Android smartphone
