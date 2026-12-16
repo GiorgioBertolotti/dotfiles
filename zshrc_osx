@@ -81,6 +81,16 @@ export PATH=/opt/homebrew/opt/ruby/bin:$PATH
 
 # Custom commands
 
+# Keep ~/dotfiles/Brewfile in sync: refresh it in the background after anything that changes installed packages
+brew() {
+    command brew "$@"
+    local ret=$?
+    if (( ret == 0 )) && [[ "$1" == (install|uninstall|remove|rm|reinstall|tap|untap|trust|untrust|autoremove) ]]; then
+        ( command brew bundle dump --file="$HOME/dotfiles/Brewfile" --force >/dev/null 2>&1 & )
+    fi
+    return $ret
+}
+
 c() {
     # Inside a project folder that has its own Claude config, suggest that config's command
     local -A projects=(
